@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bài 11</title>
+</head>
+<body>
+  <script>
+    function reverseNumber(num) {
+      let reversed = num.toString().split('').reverse().join('');
+      return parseInt(reversed);
+    }
+
+    let number = prompt("Nhập một dẫy số cần đảo ngược:");
+
+    if (isNaN(number)) {
+      document.write("Vui lòng nhập số nguyên !");
+    } else {
+      let result = reverseNumber(number);
+      document.write("Dãy số đã nhập: " + number + "<br>");
+      document.write("Dãy số khi đã đảo ngược: " + result);
+    }
+  </script>
+</body>
+</html>
+    
